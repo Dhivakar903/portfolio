@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dhivakar V | Web Developer and UI/UX Designer</title>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=Manrope:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="progress"></div>
+<header>
+  <a href="#home" class="logo">Dhivakar V</a>
+  <nav><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact">Contact</a>
+  <button id="theme" type="button">Light mode</button></nav>
+</header>
+<main>
+<section id="home" class="hero">
+  <div>
+    <h1>Dhivakar V</h1>
+    <p class="role">I’m a <span id="typed">web developer</span></p>
+    <p>I design clear interfaces and turn them into fast, responsive websites.</p>
+    <a class="btn" href="#projects">See my projects</a> <a class="btn ghost" href="#contact">Hire me</a>
+  </div>
+  <figure class="frame"><img src="photo.jpg" alt="Portrait of Dhivakar V"><i></i><i></i><i></i><i></i><figcaption>Designer + developer</figcaption></figure>
+</section>
+
+<section id="about" class="reveal">
+  <h2>About me</h2>
+  <p>I’m studying <b>B.E. Computer Science and Engineering</b> at <b>Government College of Engineering, Srirangam</b>. I enjoy the whole journey of a product, from the first wireframe to the working page. I care about readable layouts, smooth interaction and code that is easy to maintain.</p>
+  <p>I’m looking for internships and freelance work where I can build useful things and keep learning.</p>
+</section>
+
+<section id="skills" class="reveal">
+  <h2>Skills</h2>
+  <ul class="chips"><li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>Responsive design</li><li>Figma</li><li>Wireframing</li><li>Prototyping</li><li>Git and GitHub</li></ul>
+</section>
+
+<section id="projects" class="reveal">
+  <h2>Projects</h2>
+  <div class="filters"><button type="button" data-f="all" class="on">All</button><button type="button" data-f="web">Web</button><button type="button" data-f="design">UI/UX</button></div>
+  <div id="grid" class="grid"></div>
+</section>
+
+<section id="contact" class="reveal">
+  <h2>Let’s work together</h2>
+  <form id="form">
+    <input name="name" placeholder="Your name" aria-label="Your name" required>
+    <textarea name="message" rows="4" placeholder="Your message" aria-label="Your message" required></textarea>
+    <button class="btn">Open email draft</button>
+  </form>
+</section>
+</main>
+<footer>© <span id="year"></span> Dhivakar V</footer>
+<script src="script.js"></script>
+</body>
+</html>
